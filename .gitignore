@@ -1,0 +1,50 @@
+cat > .gitignore << 'EOF'
+# =========================
+# Python / Jupyter
+# =========================
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+env/
+.venv/
+venv_class_curr_dcgan/
+
+# =========================
+# Dataset
+# =========================
+data/
+DATA_ROOT/
+
+# =========================
+# Model weights / checkpoints
+# =========================
+*.pt
+*.pth
+*.ckpt
+**/checkpoints/
+
+# =========================
+# Curriculum generated files
+# =========================
+class_level_curriculum_dcgan_outputs/curriculum/
+class_level_curriculum_dcgan_outputs/checkpoints/
+
+# =========================
+# Active classwise mosaics
+# User requested to remove this folder
+# =========================
+class_level_curriculum_dcgan_outputs/mosaics_classwise_active/
+
+# =========================
+# OS / editor files
+# =========================
+.DS_Store
+.vscode/
+.idea/
+EOF
